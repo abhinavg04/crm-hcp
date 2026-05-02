@@ -1,7 +1,7 @@
 // Base API structure for future integration
 // Could be replaced with RTK Query createApi or a generic Axios instance
 
-const BASE_URL = 'http://localhost:8000/api';
+const BASE_URL = 'http://127.0.0.1:8000/api';
 
 export const submitHcpInteraction = async (data) => {
   try {
