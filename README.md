@@ -36,9 +36,10 @@ project-root/
 │
 ├── backend/
 │   ├── agent/          # LangGraph agent & tools
+│   ├── api/          # api end points
+│   ├── alembic/          #alembic migrations
 │   ├── models/         # SQLModel schemas (HCP, Interaction)
-│   ├── core/           # Config (pydantic_settings)
-│   ├── db/             # Database setup
+│   ├── core/           # Config (pydantic_settings) and db
 │   ├── main.py         # FastAPI entry point
 │   └── .env            # Environment variables
 │
@@ -64,6 +65,8 @@ Replace with your actual database credentials and Groq API key.
 uv sync
 4. Run the backend server
 uv run uvicorn main:app --reload
+
+5. run alembic migrations 
 
 Server will be available at:
 
